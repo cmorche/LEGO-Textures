@@ -4,3 +4,6 @@
 ## 2025-12-31 - [Asset Optimization]
 **Learning:** This repository consists entirely of static assets with no build system. Performance gains come exclusively from optimizing these assets (e.g., lossless PNG compression) rather than code changes.
 **Action:** Use tools like `optipng` to reduce file sizes without quality loss. Handle filenames with spaces carefully in shell commands.
+## 2025-01-30 - zopflipng Batch Timeouts
+**Learning:** `zopflipng` is significantly slower than `optipng` and can cause timeouts when processing even small batches (5 files) of large PNGs. It also doesn't always improve upon `optipng` or the original file (e.g., `LEGO Bump Map.png`).
+**Action:** Process large files individually when using `zopflipng` to avoid timeouts.

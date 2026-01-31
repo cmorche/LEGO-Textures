@@ -8,3 +8,7 @@
 ## 2025-01-29 - optipng False Negatives
 **Learning:** `optipng -o7` reported `header.png` as "already optimized", but `zopflipng` was able to reduce it by ~8% (23KB). `optipng` simulation is not a reliable indicator for maximum compression potential.
 **Action:** Always verify "optimized" files with `zopflipng` before assuming they are fully compressed, even if `optipng` reports no gains.
+
+## 2025-01-31 - [Verification Over History]
+**Learning:** Historical journal entries about unoptimized files (e.g. `header.png`) may be outdated. `zopflipng` confirmed `header.png` was already optimal despite contrary notes.
+**Action:** Always verify optimization potential on the current file state, regardless of historical notes.

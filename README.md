@@ -13,6 +13,11 @@ Instructions
 * Download the file of your choice by clicking on it, then clicking the "Raw" button above the picture at the right. Then save the image to your computer by pressing Ctrl+S on your keyboard. 
 * When using these textures in your project, you must give credit to me, rioforce, for the textures. See license below.
 
+Performance
+===========
+
+To ensure fast load times and efficient repository usage, PNG assets should be optimized using lossless compression tools. We recommend using `zopflipng` or `optipng` to minimize file size without sacrificing quality.
+
 Support
 =======
 

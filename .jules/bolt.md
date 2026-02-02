@@ -8,3 +8,7 @@
 ## 2025-01-29 - optipng False Negatives
 **Learning:** `optipng -o7` reported `header.png` as "already optimized", but `zopflipng` was able to reduce it by ~8% (23KB). `optipng` simulation is not a reliable indicator for maximum compression potential.
 **Action:** Always verify "optimized" files with `zopflipng` before assuming they are fully compressed, even if `optipng` reports no gains.
+
+## 2025-02-02 - zopflipng Timeouts & Variance
+**Learning:** `zopflipng` is computationally expensive; batch processing just 4 files (~1.2MB total) caused a timeout (>400s). Optimization gains vary wildly: some files yield ~28% reduction ("Cave Girl"), while others <5% ("Slithra Head").
+**Action:** Process files individually or in pairs to avoid timeouts. Prioritize finding "outliers" (files with >10% potential) rather than optimizing everything blindly.

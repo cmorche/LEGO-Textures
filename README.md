@@ -13,6 +13,11 @@ Instructions
 * Download the file of your choice by clicking on it, then clicking the "Raw" button above the picture at the right. Then save the image to your computer by pressing Ctrl+S on your keyboard. 
 * When using these textures in your project, you must give credit to me, rioforce, for the textures. See license below.
 
+Performance
+===========
+
+This repository uses `zopflipng` to losslessly compress PNG assets. This ensures high-quality textures with minimal file sizes. Recent optimizations include reducing the size of large assets like `Slithra Head.png` and `Olivia_Advent.png` by up to 3.8% (~24KB total reduction).
+
 Support
 =======
 

@@ -8,3 +8,7 @@
 ## 2025-01-29 - optipng False Negatives
 **Learning:** `optipng -o7` reported `header.png` as "already optimized", but `zopflipng` was able to reduce it by ~8% (23KB). `optipng` simulation is not a reliable indicator for maximum compression potential.
 **Action:** Always verify "optimized" files with `zopflipng` before assuming they are fully compressed, even if `optipng` reports no gains.
+
+## 2025-02-04 - [Zopfli Effectiveness]
+**Learning:** `zopflipng` (from `zopfli` package) reliably squeezes out extra bytes (~2-4%) even from files that might appear optimized. It is computationally expensive, so it's best suited for targeted optimization of the largest assets rather than batch processing everything.
+**Action:** Use `zopflipng -y` on specific large PNGs (>300KB) to achieve measurable wins without hitting timeout limits.

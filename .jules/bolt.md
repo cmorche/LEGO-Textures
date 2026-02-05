@@ -8,3 +8,7 @@
 ## 2025-01-29 - optipng False Negatives
 **Learning:** `optipng -o7` reported `header.png` as "already optimized", but `zopflipng` was able to reduce it by ~8% (23KB). `optipng` simulation is not a reliable indicator for maximum compression potential.
 **Action:** Always verify "optimized" files with `zopflipng` before assuming they are fully compressed, even if `optipng` reports no gains.
+
+## 2025-10-24 - Huge Win with Cave Girl Asset
+**Learning:** Optimizing `LEGO Minifigures/Series 5/Cave Girl/Cave Girl Torso (Front+Back).png` yielded a massive ~28% size reduction (78KB).
+**Action:** Always check large assets in `LEGO Minifigures` directories as they may contain significant unoptimized data.

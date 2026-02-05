@@ -13,6 +13,12 @@ Instructions
 * Download the file of your choice by clicking on it, then clicking the "Raw" button above the picture at the right. Then save the image to your computer by pressing Ctrl+S on your keyboard. 
 * When using these textures in your project, you must give credit to me, rioforce, for the textures. See license below.
 
+
+Performance
+===========
+
+This repository uses lossless compression (e.g., `zopflipng`) to minimize file sizes without reducing image quality. Please ensure any new assets are optimized before committing.
+
 Support
 =======
 
